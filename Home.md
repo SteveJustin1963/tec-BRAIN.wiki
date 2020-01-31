@@ -13,7 +13,10 @@ Senses and expressions added via IO board 64bit ADNS2620 vision, microphone ADC 
 # Theory - testable
 # Prediction
 # Method 
-1. make small gelatine cube, attached 5 piezos, test
+1. piezo build test driver circuit
+2. make small gelatine cube, attached 5 piezos, test
+
+
 
 # Test
 # Report, figures, tables

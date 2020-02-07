@@ -32,6 +32,8 @@ Senses and expressions added via IO board 64bit ADNS2620 vision, microphone ADC 
 # Acknowledgements
 # References
 google; chaos circuits
+http://sprott.physics.wisc.edu/pubs/paper352.pdf
+
 
 
 # Iterate, new hypotheses or predictions

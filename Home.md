@@ -1,6 +1,4 @@
-Welcome to the 16.6-tecBRAIN wiki!
-
-
+Welcome to tec-BRAIN wiki!
 
 
 # Abstract

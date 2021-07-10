@@ -8,6 +8,10 @@
 
 
 # Iterate
+
+We will roll this all into the https://github.com/SteveJustin1963/tec-BOT and others
+
+
 - try different echo mediums and methods
 - try chaos ccts
 - try different neural systems, synthetic and organic

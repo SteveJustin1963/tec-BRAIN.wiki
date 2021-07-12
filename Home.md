@@ -13,6 +13,8 @@ We will roll this all into the https://github.com/SteveJustin1963/tec-BOT and ot
 
 
 - try different echo mediums and methods
+ - 1
+
 - try chaos ccts
 - try different neural systems, synthetic and organic
 

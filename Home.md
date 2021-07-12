@@ -11,10 +11,12 @@
 
 We will roll this all into the https://github.com/SteveJustin1963/tec-BOT and others
 
-
-- try different echo mediums and methods
- - 1
-
-- try chaos ccts
-- try different neural systems, synthetic and organic
+### try different echo mediums and methods
+- chaos ccts
+- cellular automata
+- optical loop
+### replace medium with actual AI
+- neural net in hw/sw
+- synthetic 
+- organic
 

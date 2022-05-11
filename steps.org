@@ -3,7 +3,8 @@ The wave equation is:
 ```
 $$\frac{\partial^2 u}{\partial t^2} = c^2 \nabla^2 u$$
 where $u$ is the displacement of the wave, $t$ is time, $c$ is the speed of the wave, and $\nabla^2$ is the Laplacian operator.
-``
+```
+ 
 The wave equation is a linear equation, so it can be solved by the method of separation of variables.
 
 ```

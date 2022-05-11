@@ -62,4 +62,5 @@ $\lambda$ is a constant of proportionality. It has units of 1/length and determi
 
 ![2](https://user-images.githubusercontent.com/58069246/167781039-f25aa0a4-8b31-4a49-a189-c2be1372c38f.gif)
 
+![3](https://user-images.githubusercontent.com/58069246/167781242-71097ad6-ad82-4025-8adb-71bfe2374741.gif)
 

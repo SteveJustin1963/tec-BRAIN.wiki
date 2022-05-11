@@ -8,7 +8,8 @@ where $A$, $B$, $C$, and $D$ are constants.
 ```
 ### explain
  
-This is the most general solution to the wave equation. It is a sum of two traveling waves moving in opposite directions, plus a constant term (which represents a standing wave) plus a linear term (which represents a wave with constant velocity). 
+This is the most general solution to the wave equation. It is a sum of two travelling waves moving in opposite directions, 
+plus a constant term (which represents a standing wave) plus a linear term (which represents a wave with constant velocity). 
 
 ### write FORTRAN 95 code
 ```
@@ -28,30 +29,11 @@ end program wave_equation
 ### convert to forth 83 code
 ```
 : wave-equation ( c lambda -- u )
-2dup exp swap
-over over
+2dup exp swap over over
+/ swap exch * sin cos * +
+  swap exch exp swap over over
 /
-swap
-exch
-*
-sin
-cos
-*
-+
-swap
-exch
-exp
-swap
-over over
-/
-swap
-exch
-*
-sin
-cos
-*
-+
-+
+  swap exch * sin cos * + +
 ;
 ```
 ### maths

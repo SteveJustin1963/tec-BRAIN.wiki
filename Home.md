@@ -46,3 +46,19 @@ $\lambda$ is a constant of proportionality. It has units of 1/length and determi
 
 ![3](https://user-images.githubusercontent.com/58069246/167781242-71097ad6-ad82-4025-8adb-71bfe2374741.gif)
 
+### 2d wave equation explain
+
+The 2d wave equation is a partial differential equation that describes the propagation of waves in two dimensions. 
+The wave equation in two dimensions is given by:
+```
+∂^2u/∂t^2 = c^2∂^2u/∂x^2 + c^2∂^2u/∂y^2
+```
+This equation describes how a wave travels through a medium in two dimensions. The variable u represents the wave function, t is time, and x and y are the spatial coordinates. c is the speed of the wave.
+
+The wave equation in three dimensions is given by:
+```
+∂^2u/∂t^2 = c^2∂^2u/∂x^2 + c^2∂^2u/∂y^2 + c^2∂^2u/∂z^2
+```
+
+This equation describes how a wave travels through a medium in three dimensions. The variable u represents the wave function, t is time, and x, y, and z are the spatial coordinates. c is the speed of the wave.
+

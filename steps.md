@@ -55,3 +55,30 @@ $$u(x,t) = Ae^{\sqrt{-\frac{\lambda}{c^2}}x} + Be^{-\sqrt{-\frac{\lambda}{c^2}}x
 where $A$, $B$, $C$, and $D$ are constants.
 ```
 
+### explain 
+```
+$$u(x,t) = Ae^{\sqrt{-\frac{\lambda}{c^2}}x} + Be^{-\sqrt{-\frac{\lambda}{c^2}}x} + Ct + D$$
+where $A$, $B$, $C$, and $D$ are constants.
+```
+This is the most general solution to the wave equation. It is a sum of two traveling waves moving in opposite directions, plus a constant term (which represents a standing wave) plus a linear term (which represents a wave with constant velocity). 
+
+### write FORTRAN 95 code
+
+program wave_equation
+implicit none
+!declare variables
+real :: c, lambda, u
+integer :: x, t
+!set values of variables
+c = 3.0
+lambda = -1.0
+!calculate solution
+u = exp(sqrt(lambda/c^2)*x)*(A*cos(sqrt(lambda/c^2)*t)+B*sin(sqrt(lambda/c^2)*t)) + exp(-sqrt(lambda/c^2)*x)*(C*cos(sqrt(lambda/c^2)*t)+D*sin(sqrt(lambda/c^2)*t)) + E*t + F
+end program wave_equation
+
+### convert to forth 83 code
+: wave-equation ( c lambda -- u )
+2dup exp swap over over / swap exch * sin cos * + swap exch exp swap over over / swap exch * sin cos * + + 
+;
+
+

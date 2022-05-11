@@ -54,3 +54,6 @@ cos
 +
 ;
 ```
+### maths
+![1](https://user-images.githubusercontent.com/58069246/167780552-561ce4c2-adc3-45e3-b11b-dadf26489d89.gif)
+

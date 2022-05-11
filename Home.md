@@ -57,3 +57,9 @@ cos
 ### maths
 ![1](https://user-images.githubusercontent.com/58069246/167780552-561ce4c2-adc3-45e3-b11b-dadf26489d89.gif)
 
+- what is lambda?
+$\lambda$ is a constant of proportionality. It has units of 1/length and determines the wave's wavelength.
+
+![2](https://user-images.githubusercontent.com/58069246/167781039-f25aa0a4-8b31-4a49-a189-c2be1372c38f.gif)
+
+

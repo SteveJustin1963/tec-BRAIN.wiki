@@ -13,7 +13,7 @@ This is the most general solution to the wave equation. It is a sum of two trave
 opposite directions, plus a constant term (which represents a standing wave) plus a linear term 
 (which represents a wave with constant velocity). 
 
-### write FORTRAN 95 code
+## FORTRAN 95 code
 ```
 program wave_equation
 implicit none
@@ -64,3 +64,45 @@ The wave equation in three dimensions is given by:
 
 This equation describes how a wave travels through a medium in three dimensions. The variable u represents the wave function, t is time, and x, y, and z are the spatial coordinates. c is the speed of the wave.
 
+
+## equations related to echo and vibrations in a block of jelly
+
+1. Wave Equation: ΔP/Δt = -Bv∇^2P - g∇h 
+2. Speed of Sound: v = √(Y/ρ)
+3. Reflection Coefficient: R = (Z2-Z1)/(Z2+Z1)
+4. Refraction Coefficient: n = c1/c2
+5. Snell's Law: sinθ1/sinθ2 = v1/v2
+6. Young's Modulus: Y = σ/ε
+7. Frequency: f = 1/T
+8. Intensity: I = P/A
+9. Pressure Drop: ΔP = -ρgZ
+10. Damping Coefficient: D = 2πfη
+
+The 10 equations listed can be combined to study vibrations and echoes in a block of jelly. The wave equation describes the behavior of sound waves travelling through a medium and how they reflect off of surfaces. The speed of sound equation describes the speed of sound in a given medium, while the reflection and refraction coefficients describe how sound waves interact with boundaries. Snell's law describes how sound waves refract at an interface between two different media. Young's modulus is used to describe the elastic properties of a material, while the frequency equation is used to calculate the frequency of a wave. The intensity equation is used to calculate the intensity of sound waves, while the pressure drop equation is used to calculate the pressure drop over a given distance. Finally, the damping coefficient can be used to calculate the damping of a wave.
+
+All of these equations can be used to study vibrations and echoes in a block of jelly, as the equations describe the behavior of sound waves travelling through a material and how they interact with boundaries.
+show worked example for all 10
+
+Let's consider a block of jelly with a bulk modulus of 1.5MPa, a density of 1000kg/m3, a gravitational potential of 9.8m/s2, a Young's modulus of 0.002MPa, a frequency of 1kHz, an intensity of 1Pa, a pressure drop of 0.2MPa, and a damping coefficient of 0.2. 
+
+The wave equation for this jelly block is: ΔP/Δt = -1.5MPa*v∇^2P - 9.8m/s2*∇h 
+
+The speed of sound in the jelly is given by the equation: v = √(1.5MPa/1000kg/m3) = 0.472m/s
+
+The reflection coefficient is given by the equation: R = (Z2-Z1)/(Z2+Z1)
+
+The refraction coefficient is given by the equation: n = c1/c2
+
+Snell's law can be used to calculate the angles of sound wave refraction at an interface between two media: sinθ1/sinθ2 = v1/v2
+
+The Young's modulus of the jelly is given by the equation: Y = σ/ε = 1.5MPa/0.002MPa = 750MPa
+
+The frequency of the wave is given by the equation: f = 1/T = 1/1kHz = 1kHz
+
+The intensity of the wave is given by the equation: I = P/A = 1Pa
+
+The pressure drop is given by the equation: ΔP = -ρgZ = -1000kg/m3*9.8m/s2*0.2m = -19.6Pa
+
+The damping coefficient is given by the equation: D = 2πfη = 2*π*1kHz*0.2 = 1.25
+
+## 

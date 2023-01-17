@@ -1,4 +1,12 @@
-## ∂²u/∂t² = c² ∇²u
+## The wave equation ∂²u/∂t² = c² ∇²u 
+describes the behavior of waves in a medium.
+
+The left-hand side of the equation, ∂²u/∂t², represents the acceleration of the wave over time. The second derivative of the function u with respect to time (t) is a measure of how quickly the wave is changing its velocity.
+
+The right-hand side of the equation, c² ∇²u, represents the spatial variations of the wave. The Laplacian operator (∇²) acts on the function u, and is a measure of the "sharpness" or "smoothness" of the field at a given point. The constant c² is a proportionality constant that relates the spatial and temporal variations of the wave.
+
+In this equation, u is the displacement of the wave from its equilibrium position. This equation can be used to describe different types of waves, such as sound waves, electromagnetic waves, and water waves, as long as the medium in which the waves are traveling can be modeled as isotropic and homogeneous.
+
 $$\frac{\partial^2 u}{\partial t^2} = c^2 \nabla^2 u$$
 where $u$ is the displacement of the wave, $t$ is time, $c$ is the speed of the wave, and $\nabla^2$ is 
 the Laplacian operator. The wave equation is a linear equation, so it can be solved by the method of 

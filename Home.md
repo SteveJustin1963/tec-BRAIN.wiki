@@ -220,6 +220,13 @@ The Laplacian operator can also be used to describe the propagation of waves in 
 
 Additionally, Laplacian operator is used in solving the Schrodinger equation in Quantum mechanics which describes the time-evolution of a quantum mechanical system.
 
+## The Helmholtz equation 
+is a simplified form of the wave equation that applies to waves that are not affected by any sources or sinks. The equation is written as ∇²Φ + k²Φ = 0, where Φ is the amplitude of the wave, and k is the wave number.
+
+The Laplacian operator (∇²) on the left-hand side of the equation represents the spatial variations of the wave, and it is a measure of the "sharpness" or "smoothness" of the field at a given point. The term k²Φ on the right-hand side represents the temporal variations of the wave. The wave number k is a scalar quantity that is related to the wavelength and frequency of the wave, and it is given by k = 2π/λ, where λ is the wavelength.
+
+The Helmholtz equation is a homogeneous equation, which means that the right-hand side of the equation is equal to zero, and it describes waves in an infinite, homogeneous medium. The solutions to the Helmholtz equation are the so-called "plane waves" which have constant amplitude, phase and direction of propagation. These solutions take the form of e^(i(kx-wt))
+
+The Helmholtz equation is used in many fields such as physics, engineering, and mathematics. It is used to study waves in a wide range of physical systems, such as acoustics, electromagnetism, and fluid dynamics, and it is also used to solve problems in fields such as optics and quantum mechanics.
+
 ## 
-
-

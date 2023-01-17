@@ -34,6 +34,63 @@ end program wave_equation
 x @ exp f* lambda c* 2 f/ sqrt f* t @ cos A f* * t 
 @ sin B f* + + exp -lambda c* 2 f/ sqrt f* t @ cos C f* * t @ sin D f* + + t @ E f* + F f+ ;
 ```
+unroll with forth 83 primities
+
+3.0 f! c
+-1.0 f! lambda
+x f@
+exp f* lambda c* 2 f/
+sqrt f* t @
+cos A f* t @
+sin B f* + +
+exp -lambda c* 2 f/
+sqrt f* t @
+cos C f* t @
+sin D f* + +
+t @
+E f* F f+ + ;
+
+unroll more
+
+0 f! c
+-1 f! lambda
+x f@ exp f* lambda c* 2 f/ sqrt f* t @ cos A f* t @ sin B f* + + exp -lambda c* 2 f/ sqrt f* t @ cos C f* t @ sin D f* + + t @ E f* F f+ +;
+
+dup f* dup f* + f/ dup f* cos A f* sin B f* + + dup f* dup f* - f/ dup f* cos C f* sin D f* + + t @ E f* F f+ + + exp ;
+
+show a primitive routine for cos
+
+: cos ( x -- cosx )
+   1e f!
+   x f@ 1e f* x f* x f* * - 0.5 f* exp 1e f/ * ;
+
+show a primitive routine for sin
+
+: sin ( x -- sinx )
+   1e f!
+   x f@ 1e f* x f* x f* * - 0.5 f* exp 1e f/ dup f* x f@ x f@ - f* + ;
+
+show primitives for lambda
+
+: lambda ( -- lambda )
+   -1 f! ;
+
+show primitives for c
+
+: c ( -- c )
+   0 f! ;
+
+for sqrt 
+
+: sqrt ( x -- sqrtx )
+   x f@ 0.5 f* exp ;
+
+
+
+
+
+
+
 ### maths
 ![1](https://user-images.githubusercontent.com/58069246/167780552-561ce4c2-adc3-45e3-b11b-dadf26489d89.gif)
 

@@ -11,6 +11,27 @@ This is the most general solution to the wave equation. It is a sum of two trave
 opposite directions, plus a constant term (which represents a standing wave) plus a linear term 
 (which represents a wave with constant velocity). 
 
+## sudo
+
+#include<stdio.h>
+#include<math.h>
+
+int main()
+{
+    //declare variables
+    float c, lambda, u;
+    int x, t;
+    
+    //set values of variables
+    c = 3.0;
+    lambda = -1.0;
+    
+    //calculate solution
+    u = exp(sqrt(lambda/pow(c, 2)) * x) * (A * cos(sqrt(lambda/pow(c, 2)) * t) + B * sin(sqrt(lambda/pow(c, 2)) * t)) + exp(-sqrt(lambda/pow(c, 2)) * x) * (C * cos(sqrt(lambda/pow(c, 2)) * t) + D * sin(sqrt(lambda/pow(c, 2)) * t)) + E * t + F;
+    
+    return 0;
+}
+
 ## code into FORTRAN 95 
 ```
 program wave_equation
@@ -85,8 +106,32 @@ for sqrt
 : sqrt ( x -- sqrtx )
    x f@ 0.5 f* exp ;
 
+for exp 
 
+: exp ( x -- expx )
+   1e f!
+   x f@ 1e f* x f* x f* * - 0.5 f* exp 1e f/ ;
 
+this is recursive, i am trying to avoide that
+
+: exp ( x -- expx )
+   1e f!
+   x f@ 1e f* x f* x f* * - 0.5 f* 1
+   dup f* x f@ x f@ - f* + 
+   dup f* x f@ x f@ - f* + 
+   dup f* x f@ x f@ - f* + 
+   dup f* x f@ x f@ - f* + 
+   dup f* x f@ x f@ - f* + 
+   dup f* x f@ x f@ - f* + 
+   dup f* x f@ x f@ - f* + 
+   dup f* x f@ x f@ - f* + 
+   dup f* x f@ x f@ - f* + 
+   dup f* x f@ x f@ - f* + 
+   1e f/ * ;
+
+what does 1e mean ?
+
+1e is a constant that is equal to 10^1 or 10. It is used in this context to calculate the value of the exponential function.
 
 
 

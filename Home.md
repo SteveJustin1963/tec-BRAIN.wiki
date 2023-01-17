@@ -202,4 +202,16 @@ The pressure drop is given by the equation: ΔP = -ρgZ = -1000kg/m3*9.8m/s2*0.2
 
 The damping coefficient is given by the equation: D = 2πfη = 2*π*1kHz*0.2 = 1.25
 
+## The Laplacian operator 
+is a differential operator that acts on a scalar or vector field, and is defined as the divergence of the gradient of the field. In other words, it is a measure of the "sharpness" or "smoothness" of a field at a given point. The Laplacian is often denoted by the symbol ∇², and in Cartesian coordinates it is given by the sum of the second partial derivatives with respect to each variable. In two dimensions it is given by ∇² = ∂²/∂x² + ∂²/∂y² and in three dimensions is given by ∇² = ∂²/∂x² + ∂²/∂y² + ∂²/∂z² . Laplacian is used in many fields such as image processing, heat transfer, and quantum mechanics.
+
+## how is it used with waves?
+The Laplacian operator is commonly used in the study of wave phenomena, particularly in the context of the wave equation. The wave equation is a partial differential equation that describes the behavior of waves in a given medium, and it can be derived from the principles of physics and mechanics. The wave equation is often written in the form ∇²Φ = 1/c² ∂²Φ/∂t² , where Φ is the amplitude of the wave, c is the speed of the wave in the medium, and t is time. The Laplacian operator (∇²) on the left-hand side of the equation represents the spatial variations of the wave, while the second derivative with respect to time ( ∂²Φ/∂t²) on the right-hand side represents the temporal variations of the wave.
+
+The Laplacian operator can also be used to describe the propagation of waves in the context of the Helmholtz equation, which is a simplified form of the wave equation that applies to waves that are not affected by any sources or sinks. The Helmholtz equation is written as ∇²Φ + k²Φ = 0 , where k is the wave number and Φ is the amplitude of the wave. This equation describes waves in an infinite, homogeneous medium, and the solutions to this equation are the so-called "plane waves" which have constant amplitude, phase and direction of propagation.
+
+Additionally, Laplacian operator is used in solving the Schrodinger equation in Quantum mechanics which describes the time-evolution of a quantum mechanical system.
+
 ## 
+
+

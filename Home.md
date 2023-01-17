@@ -28,13 +28,11 @@ end program wave_equation
 
 ## convert to forth 83 code
 ```
-: wave-equation ( c lambda -- u )
-2dup exp swap over over
-/ swap exch * sin cos * +
-  swap exch exp swap over over
-/
-  swap exch * sin cos * + +
-;
+: wave_equation
+3.0 f! c
+-1.0 f! lambda
+x @ exp f* lambda c* 2 f/ sqrt f* t @ cos A f* * t 
+@ sin B f* + + exp -lambda c* 2 f/ sqrt f* t @ cos C f* * t @ sin D f* + + t @ E f* + F f+ ;
 ```
 ### maths
 ![1](https://user-images.githubusercontent.com/58069246/167780552-561ce4c2-adc3-45e3-b11b-dadf26489d89.gif)

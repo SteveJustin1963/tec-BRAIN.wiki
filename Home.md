@@ -66,7 +66,7 @@ Where the regularization term is used to prevent overfitting.
 
 It's important to note that this is a very high level overview of the math behind reservoir computing, in order to understand it in depth, a person needs to have a good understanding of machine learning and dynamical systems.
 
-## simple example of how the reservoir computing algorithm can be implemented in C. 
+## simple example reservoir computing algorithm in C. 
 `rc.c`
 
 The reservoir function takes the inputs, reservoir state, and weights as arguments, and updates the reservoir state and computes the output using the equations I mentioned earlier.

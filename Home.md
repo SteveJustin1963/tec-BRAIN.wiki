@@ -118,7 +118,7 @@ Reservoir computing is a powerful computational paradigm that has been shown to 
 
 
 
-### athematics for echoes in a sphere filled with water 
+## Mathematics for echoes in a sphere filled with water 
 is the same as for echoes in a sphere filled with any other material. The echo is created when the sound waves reflect off of a surface. The size of the sphere will determine how long the echo will last; what is the wave equation for waves travel through a medium and how they reflect off of surfaces. 
 ```
 The wave equation is:
@@ -143,7 +143,7 @@ code we.f95
 
 
 
-### Iterate
+## Iterate
 - try other RC tanks
 - try DOL matrix
 - chaos ccts
@@ -303,7 +303,7 @@ what does 1e mean ?
 
 
 
-### maths
+## maths
 ![1](https://user-images.githubusercontent.com/58069246/167780552-561ce4c2-adc3-45e3-b11b-dadf26489d89.gif)
 
 ## what is lambda?

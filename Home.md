@@ -30,6 +30,43 @@ GRUs have been used to build successful models for a variety of tasks, including
 
 The term “gated recurrent unit” was coined by Cho et al. in 2014.
 
+
+## The mathematical equations behind reservoir computing 
+are quite complex and detailed, but I will try to give a general overview.
+
+The reservoir is typically a recurrent neural network (RNN) that is defined by the following equations:
+
+x(t) = f(W_in u(t) + W_rec x(t-1) + b)
+
+y(t) = W_out x(t)
+
+Where:
+
+x(t) is the state of the reservoir at time t
+u(t) is the input signal at time t
+f(x) is a nonlinear activation function, such as a sigmoid or a hyperbolic tangent
+W_in is the input weight matrix
+W_rec is the recurrent weight matrix
+b is the bias vector
+W_out is the output weight matrix
+y(t) is the output of the reservoir at time t
+The input weight matrix W_in, recurrent weight matrix W_rec, and bias vector b are typically chosen randomly and fixed during training.
+
+The readout layer is then trained to output a repeating pattern by adjusting the output weight matrix W_out.
+
+The readout layer can be trained using linear regression or Ridge regression, which are optimization techniques to adjust the weights of the output layer to minimize the difference between the predicted output and the actual output.
+
+Linear regression is defined by:
+y = W_out x(t) + b
+
+Ridge Regression is defined by:
+y = W_out x(t) + b + Regularization term (lambda*||W_out||^2)
+
+Where the regularization term is used to prevent overfitting.
+
+It's important to note that this is a very high level overview of the math behind reservoir computing, in order to understand it in depth, a person needs to have a good understanding of machine learning and dynamical systems.
+
+
 ## Applications
 
 Reservoir computing has been applied to a variety of tasks, including:
@@ -66,14 +103,13 @@ However, reservoir computing also has a number of disadvantages, including:
 - more data required – since the network states are not updated during training, more data is required to train the network
 - longer training time – since the network states are not updated during training, the training process can take longer
 
-## Conclusion
 
 Reservoir computing is a powerful computational paradigm that has been shown to be competitive with, or even superior to, traditional neural networks for a variety of tasks. Reservoir computing is also much simpler to train, since the only “training” required is to adjust the recurrent connection weights; the states of the reservoir neurons are usually set to small random values and are not updated during training.
 
 
 
-### Maths
-The mathematics for echoes in a sphere filled with water is the same as for echoes in a sphere filled with any other material. The echo is created when the sound waves reflect off of a surface. The size of the sphere will determine how long the echo will last; what is the wave equation for waves travel through a medium and how they reflect off of surfaces. 
+### athematics for echoes in a sphere filled with water 
+is the same as for echoes in a sphere filled with any other material. The echo is created when the sound waves reflect off of a surface. The size of the sphere will determine how long the echo will last; what is the wave equation for waves travel through a medium and how they reflect off of surfaces. 
 ```
 The wave equation is:
 wave equation: ΔP/Δt = -Bv∇^2P - g∇h 

@@ -36,9 +36,9 @@ are quite complex and detailed, but I will try to give a general overview.
 
 The reservoir is typically a recurrent neural network (RNN) that is defined by the following equations:
 
-x(t) = f(W_in u(t) + W_rec x(t-1) + b)
+`x(t) = f(W_in u(t) + W_rec x(t-1) + b)`
 
-y(t) = W_out x(t)
+`y(t) = W_out x(t)`
 
 Where:
 
@@ -57,10 +57,10 @@ The readout layer is then trained to output a repeating pattern by adjusting the
 The readout layer can be trained using linear regression or Ridge regression, which are optimization techniques to adjust the weights of the output layer to minimize the difference between the predicted output and the actual output.
 
 Linear regression is defined by:
-y = W_out x(t) + b
+`y = W_out x(t) + b`
 
 Ridge Regression is defined by:
-y = W_out x(t) + b + Regularization term (lambda*||W_out||^2)
+`y = W_out x(t) + b + Regularization term (lambda*||W_out||^2)`
 
 Where the regularization term is used to prevent overfitting.
 

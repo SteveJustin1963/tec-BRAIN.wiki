@@ -223,7 +223,7 @@ x @ exp f* lambda c* 2 f/ sqrt f* t @ cos A f* * t
 @ sin B f* + + exp -lambda c* 2 f/ sqrt f* t @ cos C f* * t @ sin D f* + + t @ E f* + F f+ ;
 ```
 unroll with forth 83 primities
-
+```
 3.0 f! c
 -1.0 f! lambda
 x f@
@@ -295,6 +295,7 @@ this is recursive, i am trying to avoide that
    dup f* x f@ x f@ - f* + 
    dup f* x f@ x f@ - f* + 
    1e f/ * ;
+```
 
 what does 1e mean ?
 
@@ -348,7 +349,7 @@ All of these equations can be used to study vibrations and echoes in a block of 
 show worked example for all 10
 
 Let's consider a block of jelly with a bulk modulus of 1.5MPa, a density of 1000kg/m3, a gravitational potential of 9.8m/s2, a Young's modulus of 0.002MPa, a frequency of 1kHz, an intensity of 1Pa, a pressure drop of 0.2MPa, and a damping coefficient of 0.2. 
-
+```
 The wave equation for this jelly block is: ΔP/Δt = -1.5MPa*v∇^2P - 9.8m/s2*∇h 
 
 The speed of sound in the jelly is given by the equation: v = √(1.5MPa/1000kg/m3) = 0.472m/s
@@ -368,7 +369,7 @@ The intensity of the wave is given by the equation: I = P/A = 1Pa
 The pressure drop is given by the equation: ΔP = -ρgZ = -1000kg/m3*9.8m/s2*0.2m = -19.6Pa
 
 The damping coefficient is given by the equation: D = 2πfη = 2*π*1kHz*0.2 = 1.25
-
+```
 ## The Laplacian operator 
 is a differential operator that acts on a scalar or vector field, and is defined as the divergence of the gradient of the field. In other words, it is a measure of the "sharpness" or "smoothness" of a field at a given point. The Laplacian is often denoted by the symbol ∇², and in Cartesian coordinates it is given by the sum of the second partial derivatives with respect to each variable. In two dimensions it is given by ∇² = ∂²/∂x² + ∂²/∂y² and in three dimensions is given by ∇² = ∂²/∂x² + ∂²/∂y² + ∂²/∂z² . Laplacian is used in many fields such as image processing, heat transfer, and quantum mechanics.
 
@@ -382,7 +383,7 @@ The Laplacian operator can also be used to describe the propagation of waves in 
 Additionally, Laplacian operator is used in solving the Schrodinger equation in Quantum mechanics which describes the time-evolution of a quantum mechanical system.
 
 ## The Helmholtz equation 
-is a simplified form of the wave equation that applies to waves that are not affected by any sources or sinks. The equation is written as ∇²Φ + k²Φ = 0, where Φ is the amplitude of the wave, and k is the wave number.
+is a simplified form of the wave equation that applies to waves that are not affected by any sources or sinks. The equation is written as `∇²Φ + k²Φ = 0`, where Φ is the amplitude of the wave, and k is the wave number.
 
 The Laplacian operator (∇²) on the left-hand side of the equation represents the spatial variations of the wave, and it is a measure of the "sharpness" or "smoothness" of the field at a given point. The term k²Φ on the right-hand side represents the temporal variations of the wave. The wave number k is a scalar quantity that is related to the wavelength and frequency of the wave, and it is given by k = 2π/λ, where λ is the wavelength.
 

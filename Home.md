@@ -179,7 +179,7 @@ opposite directions, plus a constant term (which represents a standing wave) plu
 (which represents a wave with constant velocity). 
 
 ## sudo
-
+```
 #include<stdio.h>
 #include<math.h>
 
@@ -198,7 +198,7 @@ int main()
     
     return 0;
 }
-
+```
 ## code into FORTRAN 95 
 ```
 program wave_equation

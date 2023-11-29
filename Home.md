@@ -1,70 +1,83 @@
-## Reservoir Computing
+## Reservoir Computing: Harnessing Dynamical Systems for Information Processing
 
-Reservoir computing is a computational paradigm that performs information processing using a dynamical system called a reservoir. The basic idea is to use a fixed (but usually high-dimensional and nonlinear) dynamical system as a computational substrate. The system’s dynamics are usually excited by input data, and the system’s current state is read out to perform a task such as pattern recognition, classification, and prediction.
+Reservoir computing is an innovative computational paradigm that leverages the power of dynamical systems known as "reservoirs." At its core, reservoir computing employs a fixed, often high-dimensional, and nonlinear dynamical system as a foundational computational framework. This system's dynamics are stimulated by input data, and its current state is harnessed to execute various tasks, including but not limited to pattern recognition, classification, and prediction.
 
-The term “reservoir computing” was coined in 2001 by Jürgen Schmidhuber and Sepp Hochreiter, who applied it to a special type of recurrent neural network called an echo state network.
+The term "reservoir computing" was originally introduced in 2001 by Jürgen Schmidhuber and Sepp Hochreiter, and it found early application in a specialized type of recurrent neural network called an "echo state network." This approach has since evolved and expanded, opening up exciting avenues for harnessing complex dynamical systems to perform sophisticated information processing tasks.
 
 
 
-## Echo state network
+## Echo State Network: Harnessing Recurrent Dynamics for Efficient Learning
 
-An echo state network (ESN) is a recurrent neural network with a “reservoir” of recurrently connected neurons. The state of the reservoir at each time step is read out and used to generate the network output. The reservoir is usually “initialized” by setting the states of the neurons to small random values, and the recurrent connections are typically “trained” by adjusting the connection weights so that the ESN performs a desired task, such as pattern recognition or prediction.
+An echo state network (ESN) is a specialized type of recurrent neural network (RNN) characterized by a reservoir of interconnected neurons. At each time step, the state of this reservoir is read and utilized to produce the network's output. Typically, the reservoir starts in an "initialized" state, where neuron states are set to small random values. The recurrent connections within the reservoir are then "trained" by adjusting their connection weights, enabling the ESN to perform specific tasks, such as pattern recognition and prediction.
 
-ESNs have been found to be competitive with, or even superior to, traditional recurrent neural networks for a variety of tasks. They are also much simpler to train, since the only “training” required is to adjust the recurrent connection weights; the states of the reservoir neurons are usually set to small random values and are not updated during training.
+ESNs have demonstrated their effectiveness and often outperform traditional RNNs in various applications. Remarkably, they offer a simpler training process since the focus is primarily on adapting the recurrent connection weights. The states of the reservoir neurons are typically initialized with small random values and remain unaltered during training.
 
-The term “echo state network” was coined by Jaeger in 2001.
+The term "echo state network" was introduced by Jaeger in 2001, marking a pivotal development in the field of recurrent neural networks. ESNs continue to find practical use and offer a promising approach to leverage recurrent dynamics for efficient and effective learning.
 
-## Liquid state machine
+## Liquid State Machine: Unleashing Spiking Neurons for Advanced Computation
 
-A liquid state machine (LSM) is a recurrent neural network with a “reservoir” of spiking neurons. The state of the reservoir at each time step is read out and used to generate the network output. The reservoir is usually “initialized” by setting the membrane potentials of the neurons to small random values, and the recurrent connections are typically “trained” by adjusting the connection weights so that the LSM performs a desired task, such as pattern recognition or prediction.
+A liquid state machine (LSM) represents an intriguing form of recurrent neural network enriched with a dynamic "reservoir" composed of spiking neurons. At every time step, the reservoir's state is harnessed to craft the network's output. Typically, the journey commences with an "initialization" step, where the membrane potentials of neurons are gently nudged to small random values. Subsequently, the recurrent connections within the reservoir undergo a "training" phase, where connection weights are fine-tuned to empower the LSM to excel in specific tasks like pattern recognition and prediction.
 
-LSMs have been found to be competitive with, or even superior to, traditional recurrent neural networks for a variety of tasks. They are also much simpler to train, since the only “training” required is to adjust the recurrent connection weights; the membrane potentials of the reservoir neurons are usually set to small random values and are not updated during training.
+Remarkably, LSMs have demonstrated their mettle and frequently outshine conventional recurrent neural networks across diverse applications. Furthermore, they simplify the training process significantly. The focus primarily rests on adjusting the recurrent connection weights, while the membrane potentials of reservoir neurons often remain static, initiated with small random values and left unaltered during training.
 
-The term “liquid state machine” was coined by Maass et al. in 2002.
+The term "liquid state machine" was coined by Maass et al. in 2002, marking a pivotal moment in the realm of spiking neural networks. LSMs continue to be a potent tool, offering a pathway to harness the capabilities of spiking neurons for advanced computational tasks.
 
-## Gated recurrent unit
+## Gated Recurrent Unit (GRU): Streamlined Power for Sequential Data
 
-A gated recurrent unit (GRU) is a type of recurrent neural network that has been found to be very effective for modeling sequential data, such as text, speech, and time series data. GRUs are similar to Long Short-Term Memory (LSTM) networks, but they are simpler and have fewer parameters.
+A gated recurrent unit (GRU) stands as a formidable presence within the realm of recurrent neural networks, renowned for its exceptional aptitude in modeling sequential data. Whether dealing with text, speech, or time series information, the GRU exhibits remarkable efficacy. While sharing conceptual similarities with Long Short-Term Memory (LSTM) networks, GRUs differentiate themselves through their elegance and parsimony, boasting fewer parameters.
 
-GRUs have been used to build successful models for a variety of tasks, including machine translation, speech recognition, and time series prediction.
+GRUs have consistently delivered outstanding results across a spectrum of applications, spanning from machine translation to speech recognition and time series prediction. Their ability to capture temporal dependencies makes them a valuable asset in the toolkit of deep learning practitioners.
 
-The term “gated recurrent unit” was coined by Cho et al. in 2014.
-
+The term "gated recurrent unit" was introduced by Cho et al. in 2014, ushering in a new era of recurrent neural networks that strike a balance between effectiveness and simplicity.
 
 ## The mathematical equations behind reservoir computing 
-are quite complex and detailed, but I will try to give a general overview.
+The mathematical equations behind reservoir computing can be complex, but I will provide a general overview with some corrections and clarifications:
 
-The reservoir is typically a recurrent neural network (RNN) that is defined by the following equations:
+Reservoir computing typically employs a recurrent neural network (RNN), and its behavior is governed by the following equations:
 
-`x(t) = f(W_in u(t) + W_rec x(t-1) + b)`
+1. **Reservoir Dynamics:**
+   
+   The state of the reservoir at time `t`, denoted as `x(t)`, is given by the following equation:
+   
+   ```
+   x(t) = f(W_in * u(t) + W_rec * x(t-1) + b)
+   ```
 
-`y(t) = W_out x(t)`
+   - `x(t)`: State of the reservoir at time `t`.
+   - `u(t)`: Input signal at time `t`.
+   - `f(x)`: A nonlinear activation function, such as sigmoid or hyperbolic tangent.
+   - `W_in`: Input weight matrix.
+   - `W_rec`: Recurrent weight matrix.
+   - `b`: Bias vector.
 
-Where:
+2. **Output Calculation:**
+   
+   The output of the reservoir at time `t`, denoted as `y(t)`, is computed as follows:
 
-x(t) is the state of the reservoir at time t
-u(t) is the input signal at time t
-f(x) is a nonlinear activation function, such as a sigmoid or a hyperbolic tangent
-W_in is the input weight matrix
-W_rec is the recurrent weight matrix
-b is the bias vector
-W_out is the output weight matrix
-y(t) is the output of the reservoir at time t
-The input weight matrix W_in, recurrent weight matrix W_rec, and bias vector b are typically chosen randomly and fixed during training.
+   ```
+   y(t) = W_out * x(t)
+   ```
 
-The readout layer is then trained to output a repeating pattern by adjusting the output weight matrix W_out.
+   - `y(t)`: Output of the reservoir at time `t`.
+   - `W_out`: Output weight matrix.
 
-The readout layer can be trained using linear regression or Ridge regression, which are optimization techniques to adjust the weights of the output layer to minimize the difference between the predicted output and the actual output.
+   The input weight matrix `W_in`, recurrent weight matrix `W_rec`, and bias vector `b` are typically initialized randomly and remain fixed during training.
 
-Linear regression is defined by:
-`y = W_out x(t) + b`
+3. **Training the Readout Layer:**
 
-Ridge Regression is defined by:
-`y = W_out x(t) + b + Regularization term (lambda*||W_out||^2)`
+   The readout layer is trained to produce desired output patterns. This is typically achieved using linear regression or Ridge regression, which optimize the output weight matrix `W_out`:
 
-Where the regularization term is used to prevent overfitting.
+   - **Linear Regression:** The output is calculated as `y = W_out * x(t)`.
+   
+   - **Ridge Regression:** Ridge regression includes a regularization term to prevent overfitting:
 
-It's important to note that this is a very high level overview of the math behind reservoir computing, in order to understand it in depth, a person needs to have a good understanding of machine learning and dynamical systems.
+     ```
+     y = W_out * x(t) + b + Regularization term (lambda * ||W_out||^2)
+     ```
+
+   - `lambda`: A regularization hyperparameter.
+
+This overview provides a simplified understanding of the mathematical concepts behind reservoir computing. For a more comprehensive grasp, a solid foundation in machine learning and dynamical systems is necessary. The equations outlined here describe the core principles of how reservoir computing systems evolve over time and how the readout layer is trained to produce desired output patterns.
 
 ## simple example reservoir computing algorithm in C. 
 `rc.c`

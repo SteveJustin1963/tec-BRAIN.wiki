@@ -445,28 +445,10 @@ The "reservoir" in an ESN is a set of interconnected nodes with dynamic, nonline
 Single Tank Circuit: Start with one LC tank circuit.
 Connect an inductor (L) and capacitor (C) in parallel.
 The resonant frequency is 
-�
-=
-1
-2
-�
-�
-�
-f= 
-2π 
-LC
-​
- 
-1
-​
- . For L = 10 mH and C = 0.1 µF, 
-�
-≈
-5
-�
-�
-�
-f≈5kHz.
+  
+![image](https://github.com/user-attachments/assets/1c933750-6e94-4d44-992c-145222601792)
+
+
 Add a small resistor (e.g., 100 Ω) in series with the inductor to control damping (realistic oscillations decay over time).
 Couple Multiple Tank Circuits: Create a small network (e.g., 3-5 circuits).
 Use capacitors (e.g., 0.01 µF) or resistors (e.g., 1 kΩ) to weakly couple the tank circuits. This mimics the sparse connectivity of an ESN reservoir.
@@ -477,6 +459,7 @@ In an ESN, inputs drive the reservoir’s dynamics. For your analog system:
 
 Use a signal generator (or a simple audio source like a phone with a 3.5mm jack) to inject a low-voltage AC signal (e.g., 1V, 100 Hz - 1 kHz) into one or more tank circuits.
 Connect the input signal through a small capacitor (e.g., 0.01 µF) to avoid DC offset and let the tank circuits respond dynamically.
+
 3. Amplify and Sustain Oscillations
 Tank circuits alone will decay unless energy is replenished, unlike an ESN where dynamics persist.
 
@@ -484,6 +467,7 @@ Use a transistor or op-amp as a feedback amplifier:
 Connect the tank circuit’s output to the base of an NPN transistor.
 Feed the amplified signal back into the tank via a resistor to sustain oscillations.
 Adjust feedback to avoid runaway amplification (keep it nonlinear but stable).
+
 4. Create an Output Layer
 The ESN’s output is a weighted sum of reservoir states. In this analog version:
 
@@ -491,12 +475,14 @@ Tap the voltage across each tank circuit (e.g., at the L-C junction).
 Use resistors or potentiometers to "weight" each tank’s signal (e.g., 1 kΩ, 10 kΩ).
 Sum these signals into a single output using an op-amp in a summing amplifier configuration.
 Monitor the output with a speaker, LED, or oscilloscope.
+
 5. Test and Tune
 Apply an input signal (e.g., a slow sine wave or even your voice via a microphone).
 Observe how the tank circuits oscillate and interact. The coupled tanks should produce a complex, "echoing" response to the input.
 Adjust coupling capacitors, feedback resistors, or input amplitude to get interesting dynamics without instability.
 How It Mimics a "Simple Brain"
 Dynamic Response: The tank circuits’ oscillations represent the reservoir’s ability to transform inputs into rich, time-varying patterns—similar to how a brain processes signals.
+
 Nonlinearity: Amplifiers and coupling introduce nonlinearity, a hallmark of neural computation.
 Memory: The sustained oscillations act like short-term memory, retaining echoes of past inputs (a key ESN property).
 Example Circuit (Simplified 3-Node Reservoir)
